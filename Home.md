@@ -1,4 +1,4 @@
-## Welcome to the Deutsche_Sprache wiki!
+# Welcome to the Deutsche_Sprache wiki!
 
 
 Материалы для изучения немецкого языка
